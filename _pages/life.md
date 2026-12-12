@@ -10,7 +10,7 @@ I am a strong believer that sometimes the best way to solve a problem is to clos
 
 ### ✈️ Flight History
 
-A map of my flights over the years. Select a year to explore the routes.
+I enjoy traveling, whether it is for a conference, a family trip, or simply the chance to explore somewhere new. I like wandering through unfamiliar cities, discovering unexpected places, and taking the occasional detour along the way. This map brings together my flights over the years—select a year to see where they have taken me.
 
 {% include flight-history.html %}
 
@@ -35,13 +35,14 @@ Atlanta → Chattanooga → Pigeon Forge → Cades Cove → Kuwohi → Gatlinbur
 
 <div style="max-width: 1000px; margin: 20px auto 35px auto;">
   <iframe
-    src="https://www.google.com/maps/embed?pb=!1m70!1m12!1m3!1d1989484.1482040917!2d-85.60934487819617!3d34.811734754878884!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m55!3e0!4m5!1s0x88f4fd2fe1035901%3A0x4117a3ef1892b048!2sHartsfield-Jackson%20Atlanta%20International%20Airport%2C%206000%20N%20Terminal%20Pkwy%20Suite%204000%2C%20Atlanta%2C%20GA%2030320!3m2!1d33.632418699999995!2d-84.4333116!4m5!1s0x886060408a83e785%3A0x2471261f898728aa!2sChattanooga%2C%20Tennessee!3m2!1d35.045798399999995!2d-85.3093995!4m5!1s0x88605c441d1c3b93%3A0xf363469be830741e!2sLookout%20Mountain%20Incline%20Railway%2C%203917%20St%20Elmo%20Ave%2C%20Chattanooga%2C%20TN%2037409!3m2!1d35.009540699999995!2d-85.3285813!4m5!1s0x885bff0da7e6bdcb%3A0x1770c0708e28804e!2sPigeon%20Forge%2C%20Tennessee!3m2!1d35.790391299999996!2d-83.56374819999999!4m5!1s0x885ea4af548a3245%3A0x16570a58305f1492!2sCades%20Cove%2C%20Tennessee%2037882!3m2!1d35.594259799999996!2d-83.84184809999999!4m5!1s0x88594e1ad2e07995%3A0x11a84a5e138be5cf!2sKuwohi%20Trailhead%2C%20Bryson%20City%2C%20NC%2028713!3m2!1d35.5568982!2d-83.49616549999999!4m5!1s0x885953eacb08a589%3A0x4ab1d7ae7eb779a8!2sGatlinburg%2C%20Tennessee%2037738!3m2!1d35.714259!2d-83.5101638!4m5!1s0x88f5047eecc828f3%3A0x4401b29a011fa7c9!2sWorld%20of%20Coca-Cola%2C%20121%20Baker%20St%20NW%2C%20Atlanta%2C%20GA%2030313!3m2!1d33.7625564!2d-84.39243599999999!4m5!1s0x88f4fd2fe1035901%3A0x4117a3ef1892b048!2sHartsfield-Jackson%20Atlanta%20International%20Airport%2C%206000%20N%20Terminal%20Pkwy%20Suite%204000%2C%20Atlanta%2C%20GA%2030320!3m2!1d33.632418699999995!2d-84.4333116!5e0!3m2!1sen!2sus!4v1776444603811!5m2!1sen!2sus"
+    src="https://www.google.com/maps/embed?pb=!1m64!1m12!1m3!1d1989484.1482040917!2d-85.60934487819617!3d34.811734754878884!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m49!3e0!4m5!1s0x88f4fd2fe1035901%3A0x4117a3ef1892b048!2sHartsfield-Jackson%20Atlanta%20International%20Airport%2C%206000%20N%20Terminal%20Pkwy%20Suite%204000%2C%20Atlanta%2C%20GA%2030320!3m2!1d33.632418699999995!2d-84.4333116!4m5!1s0x886060408a83e785%3A0x2471261f898728aa!2sChattanooga%2C%20Tennessee!3m2!1d35.045798399999995!2d-85.3093995!4m5!1s0x88605c441d1c3b93%3A0xf363469be830741e!2sLookout%20Mountain%20Incline%20Railway%2C%203917%20St%20Elmo%20Ave%2C%20Chattanooga%2C%20TN%2037409!3m2!1d35.009540699999995!2d-85.3285813!4m5!1s0x885bff0da7e6bdcb%3A0x1770c0708e28804e!2sPigeon%20Forge%2C%20Tennessee!3m2!1d35.790391299999996!2d-83.56374819999999!4m5!1s0x885ea4af548a3245%3A0x16570a58305f1492!2sCades%20Cove%2C%20Tennessee%2037882!3m2!1d35.594259799999996!2d-83.84184809999999!4m5!1s0x885953eacb08a589%3A0x4ab1d7ae7eb779a8!2sGatlinburg%2C%20Tennessee%2037738!3m2!1d35.714259!2d-83.5101638!4m5!1s0x88f5047eecc828f3%3A0x4401b29a011fa7c9!2sWorld%20of%20Coca-Cola%2C%20121%20Baker%20St%20NW%2C%20Atlanta%2C%20GA%2030313!3m2!1d33.7625564!2d-84.39243599999999!4m5!1s0x88f4fd2fe1035901%3A0x4117a3ef1892b048!2sHartsfield-Jackson%20Atlanta%20International%20Airport%2C%206000%20N%20Terminal%20Pkwy%20Suite%204000%2C%20Atlanta%2C%20GA%2030320!3m2!1d33.632418699999995!2d-84.4333116!5e0!3m2!1sen!2sus!4v1776444603811!5m2!1sen!2sus"
     style="width:100%; aspect-ratio:16/9; border:0; border-radius:4px; display:block;"
     allowfullscreen=""
     loading="lazy"
     referrerpolicy="no-referrer-when-downgrade">
   </iframe>
 </div>
+<p style="font-size:0.83em; color:#87929d; margin:5px 0 16px;">The original trip included Kuwohi, but its access road closes seasonally. That stop is left out of the live driving directions to help Google Maps display the route.</p>
 
 ### Cross-Country · Summer 2023
 
