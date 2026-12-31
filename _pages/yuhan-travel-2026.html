@@ -30,7 +30,9 @@ sitemap: false
 <body>
   <main class="yuhan-travel-shell">
     <h1>Yuhan's Travel</h1>
-    {% include flight-history.html flights_url="/assets/data/yuhan-2026-flights.csv" road_trips_url="/assets/data/yuhan-2026-road-trips.csv" allow_year_only=true %}
+    <script id="yuhan-inline-flights" type="application/json">{{ site.data.yuhan_flights | jsonify }}</script>
+    <script id="yuhan-inline-roads" type="application/json">{{ site.data.yuhan_road_trips | jsonify }}</script>
+    {% include flight-history.html allow_year_only=true inline_flights_id="yuhan-inline-flights" inline_roads_id="yuhan-inline-roads" %}
   </main>
 </body>
 </html>
