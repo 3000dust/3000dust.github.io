@@ -9,3 +9,9 @@ For troubleshooting: load `/assets/data/flights.csv`, `/assets/js/flight-map.js`
 ## Road Trip maps
 
 All nine road trips in `_pages/life.md` are embedded directly from their original Google Maps directions URLs (default Google road-map style), so visitors see Google's actual driving routes rather than approximate straight-line connections. The `<iframe>` embeds are set to `loading="lazy"` and retain full-screen controls. These Google embeds are independent from the interactive Flight History component, which continues to use the separate flight-map JavaScript and CSS. The old OpenStreetMap road-trip preview assets are no longer used.
+
+## Travel History road-trip overlay (2026)
+
+The combined **Travel History** map shows blue solid flight routes from `assets/data/flights.csv` and orange dashed road-trip segments from `assets/data/road-trips.csv`. The selector and Flights/Road trips checkboxes filter both. The nine original detailed Google Maps road-trip embeds further down the page are unaffected.
+
+To add a road trip, edit `assets/data/road-trips.csv` with `year,trip,leg,from,to,note`. Each row is one consecutive segment and `leg` gives order. The road data has only year granularity because exact dates were not supplied. Airports are **geographic proxies, not actual road-travel stops**: MQI for central Outer Banks, GED for Rehoboth Beach, LEB for Lebanon/Hanover and BGR for Bangor. BWI, BOS, LGB, SAN and LAX complete the four requested trips. This does **not** imply that any of these trips were flights or that the arcs reproduce actual driving roads. New airport identifiers must be added to the map's `airports` dictionary before use.

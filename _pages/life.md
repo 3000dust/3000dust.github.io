@@ -8,9 +8,11 @@ I am a strong believer that sometimes the best way to solve a problem is to clos
 
 ---
 
-### ✈️ Flight History
+### 🌍 Travel History
 
-I enjoy traveling, whether it is for a conference, a family trip, or simply the chance to explore somewhere new. I like wandering through unfamiliar cities, discovering unexpected places, and taking the occasional detour along the way. This map brings together my flights over the years—select a year to see where they have taken me.
+I enjoy traveling, whether it is for a conference, a family trip, or simply the chance to explore somewhere new. I like wandering through unfamiliar cities, discovering unexpected places, and taking the occasional detour along the way. This map brings together my flights and road trips over the years—select a year to see where they have taken me. Flights are shown in blue, and road trips in orange.
+
+*Road-trip lines use nearby airports as geographic markers, not the exact roads driven.*
 
 {% include flight-history.html %}
 
