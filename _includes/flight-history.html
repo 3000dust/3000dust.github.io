@@ -1,6 +1,6 @@
 <!-- Standalone Jekyll include: no inline map scripts or iframe. -->
-<link rel="stylesheet" href="{{ '/assets/css/flight-map.css' | relative_url }}?v=6">
-<div id="flight-history-app" data-flights-url="{{ include.flights_url | default: '/assets/data/flights.csv' | relative_url }}" data-road-trips-url="{{ include.road_trips_url | default: '/assets/data/road-trips.csv' | relative_url }}" data-allow-year-only-flights="{{ include.allow_year_only | default: false }}">
+<link rel="stylesheet" href="{{ '/assets/css/flight-map.css' | relative_url }}?v=7">
+<div id="flight-history-app" data-flights-url="{{ include.flights_url | default: '/assets/data/flights.csv' | relative_url }}" data-road-trips-url="{{ include.road_trips_url | default: '/assets/data/road-trips.csv' | relative_url }}" data-allow-year-only-flights="{{ include.allow_year_only | default: false }}" data-inline-flights-id="{{ include.inline_flights_id | default: '' }}" data-inline-roads-id="{{ include.inline_roads_id | default: '' }}">
 <div class="widget" id="widget">
   <div class="toolbar">
     <label for="year">Year <select id="year" aria-label="Select a travel year" disabled><option value="all">All years</option></select></label>
@@ -30,4 +30,4 @@
   </div>
 </div>
 </div>
-<script defer src="{{ '/assets/js/flight-map.js' | relative_url }}?v=6"></script>
+<script defer src="{{ '/assets/js/flight-map.js' | relative_url }}?v=7"></script>
