@@ -288,7 +288,7 @@ function validDate(value) {
 function parseFlights(csvText){
   const records=Array.isArray(csvText)?csvText:parseCSV(csvText).records,seen=new Set(),invalid=[],out=[];
   records.forEach((r,i)=>{
-    const date=validDate((r.date||'').trim()),from=(r.from||'').trim().toUpperCase(),to=(r.to||'').trim().toUpperCase(),note=(r.note||'').trim();
+    const rawDate=String(r.date||'').trim(),date=validDate(rawDate)||(appRoot.dataset.allowYearOnlyFlights==='true' && /^\d{4}$/.test(rawDate) && +rawDate>=1900 && +rawDate<=2100 ? rawDate : null),from=(r.from||'').trim().toUpperCase(),to=(r.to||'').trim().toUpperCase(),note=(r.note||'').trim();
     if(!date||!airports[from]||!airports[to]||from===to){invalid.push({row:i+2,reason:(!airports[from]?from+' unknown':!airports[to]?to+' unknown':'bad date or same airport')});return;}
     const rowKey=[date,from,to,note].join('|');if(seen.has(rowKey))return;seen.add(rowKey);
     out.push({kind:'flight',date,year:date.slice(0,4),from,to,note,rowKey,offset:0});

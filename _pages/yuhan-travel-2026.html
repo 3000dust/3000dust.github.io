@@ -1,0 +1,36 @@
+---
+layout: null
+permalink: /travel/yuhan-bf6ca9a75f1ba5e94bb8/
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="dark">
+  <title>Yuhan's Travel</title>
+  <style>
+    :root{color-scheme:dark}
+    html,body{margin:0;min-height:100%;background:#232832;color:#edf1f4;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    .yuhan-travel-shell{max-width:1120px;margin:0 auto;padding:36px 24px 52px}
+    .yuhan-travel-shell h1{margin:0 0 18px;font-size:clamp(1.5rem,3vw,2.15rem);font-weight:650;letter-spacing:-.02em}
+    .yuhan-travel-shell #flight-history-app{height:min(76vh,740px);min-height:480px;margin:0}
+    .yuhan-travel-shell #flight-history-app .toolbar>label[for="year"]{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+    .yuhan-travel-shell #flight-history-app .travel-legend{margin-left:0}
+    @media(max-width:600px){
+      .yuhan-travel-shell{padding:18px 12px 30px}
+      .yuhan-travel-shell h1{font-size:1.5rem;margin-bottom:12px}
+      .yuhan-travel-shell #flight-history-app{height:75vh;min-height:460px}
+    }
+  </style>
+</head>
+<body>
+  <main class="yuhan-travel-shell">
+    <h1>Yuhan's Travel</h1>
+    {% include flight-history.html flights_url="/assets/data/yuhan-2026-flights.csv" road_trips_url="/assets/data/yuhan-2026-road-trips.csv" allow_year_only=true %}
+  </main>
+</body>
+</html>
