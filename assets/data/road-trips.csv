@@ -8,3 +8,9 @@ year,trip,leg,from,to,note
 2026,Rehoboth Beach,2,GED,BWI,Spring 2026 - Rehoboth Beach to Baltimore
 2026,Southern California,1,LGB,SAN,November 2026 - Long Beach to San Diego
 2026,Southern California,2,SAN,LAX,November 2026 - San Diego to Los Angeles
+2026,Florida Return,1,TPA,DAB,Florida - Tampa through Daytona Beach
+2026,Florida Return,2,DAB,SAV,Florida to Georgia - Daytona Beach to Savannah
+2026,Florida Return,3,SAV,CAE,South Carolina transit - Columbia-area geographic proxy only
+2026,Florida Return,4,CAE,SVH,North Carolina - toward Hiddenite and Statesville
+2026,Florida Return,5,SVH,SHD,North Carolina to Virginia - via Mount Airy toward Mount Jackson
+2026,Florida Return,6,SHD,BWI,Virginia to Maryland - return toward Baltimore via Rockville
