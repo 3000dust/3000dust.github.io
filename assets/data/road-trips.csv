@@ -1,0 +1,10 @@
+year,trip,leg,from,to,note
+2026,Outer Banks,1,BWI,MQI,Spring 2026 - Baltimore to central Outer Banks
+2026,Outer Banks,2,MQI,BWI,Spring 2026 - Return to Baltimore
+2026,Maine North Woods,1,BWI,LEB,Summer 2026 - Baltimore to Lebanon NH
+2026,Maine North Woods,2,LEB,BGR,Summer 2026 - Lebanon to Bangor ME
+2026,Maine North Woods,3,BGR,BOS,Summer 2026 - Bangor to Boston MA
+2026,Rehoboth Beach,1,BWI,GED,Spring 2026 - Baltimore to Rehoboth Beach DE
+2026,Rehoboth Beach,2,GED,BWI,Spring 2026 - Rehoboth Beach to Baltimore
+2026,Southern California,1,LGB,SAN,November 2026 - Long Beach to San Diego
+2026,Southern California,2,SAN,LAX,November 2026 - San Diego to Los Angeles
