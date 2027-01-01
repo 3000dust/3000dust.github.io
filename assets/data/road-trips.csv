@@ -20,11 +20,26 @@ year,trip,leg,from,to,note
 2023,Cross-Country,2,MRY,O24,Summer 2023 - California coast to Lee Vining via Yosemite Valley
 2023,Cross-Country,3,O24,TPH,Summer 2023 - Lee Vining to Tonopah
 2023,Cross-Country,4,TPH,ENV,Summer 2023 - Tonopah to the Bonneville Salt Flats
-2023,Cross-Country,5,ENV,FNL,Summer 2023 - Bonneville Salt Flats to the Rockies near Estes Park
-2023,Cross-Country,6,FNL,GKT,Summer 2023 - Rocky Mountains to the Great Smoky Mountains
-2023,Cross-Country,7,GKT,ATL,Summer 2023 - Great Smoky Mountains to Atlanta via Cherokee
-2023,Cross-Country,8,ATL,ROA,Summer 2023 - Atlanta to Roanoke via Spartanburg
-2023,Cross-Country,9,ROA,BWI,Summer 2023 - Roanoke to Baltimore via Washington DC
+2023,Cross-Country,5,ENV,SLC,Summer 2023 - Across Utah (Salt Lake City area marker)
+2023,Cross-Country,6,SLC,RKS,Summer 2023 - Estimated route through Wyoming (Rock Springs marker)
+2023,Cross-Country,7,RKS,FNL,Summer 2023 - Wyoming to the Rockies near Estes Park CO (estimated route)
+2023,Cross-Country,8,FNL,DEN,Summer 2023 - Rocky Mountains to Denver CO
+2023,Cross-Country,9,DEN,SLN,Summer 2023 - Denver across Kansas (Salina marker)
+2023,Cross-Country,10,SLN,MKC,Summer 2023 - Across Kansas to Kansas City MO
+2023,Cross-Country,11,MKC,MWA,Summer 2023 - Kansas City through southern Illinois (estimated route near Marion)
+2023,Cross-Country,12,MWA,PAH,Summer 2023 - Southern Illinois to Paducah KY (estimated approach)
+2023,Cross-Country,13,PAH,CHA,Summer 2023 - Paducah KY to Chattanooga TN
+2023,Cross-Country,14,CHA,GKT,Summer 2023 - Chattanooga to Pigeon Forge and the Great Smoky Mountains
+2023,Cross-Country,15,GKT,24A,Summer 2023 - Great Smoky Mountains to Cherokee NC
+2023,Cross-Country,16,24A,ATL,Summer 2023 - Cherokee NC to Atlanta GA
+2023,Cross-Country,17,ATL,SPA,Summer 2023 - Atlanta to Spartanburg SC
+2023,Cross-Country,18,SPA,ROA,Summer 2023 - Spartanburg to Roanoke VA
+2023,Cross-Country,19,ROA,DCA,Summer 2023 - Roanoke to Washington DC
+2023,Cross-Country,20,DCA,BWI,Summer 2023 - Washington DC to Baltimore MD
+2023,Cross-Country,21,BWI,ILG,Summer 2023 - Baltimore through Delaware (Wilmington marker)
+2023,Cross-Country,22,ILG,TTN,Summer 2023 - Delaware through New Jersey (Trenton area marker)
+2023,Cross-Country,23,TTN,JFK,Summer 2023 - New Jersey to JFK in New York
+2023,Cross-Country,24,JFK,BWI,Summer 2023 - Return from JFK to Baltimore
 2024,Acadia National Park,1,BWI,BOS,Fall 2024 - Baltimore to the Boston area
 2024,Acadia National Park,2,BOS,BHB,Fall 2024 - Boston area to Bar Harbor and Acadia via the Maine coast
 2024,Acadia National Park,3,BHB,BWI,Fall 2024 - Bass Harbor to Baltimore
