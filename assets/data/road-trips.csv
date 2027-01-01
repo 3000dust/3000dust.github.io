@@ -1,4 +1,41 @@
 year,trip,leg,from,to,note
+2022,Great Smoky Mountains,1,ATL,CHA,Fall 2022 - Atlanta to Chattanooga
+2022,Great Smoky Mountains,2,CHA,GKT,Fall 2022 - Chattanooga to Pigeon Forge and the Smokies
+2022,Great Smoky Mountains,3,GKT,ATL,Fall 2022 - Gatlinburg to Atlanta
+2023,Cross-Country,1,SAN,MRY,Summer 2023 - San Diego to the Monterey Peninsula via Solvang
+2023,Cross-Country,2,MRY,O24,Summer 2023 - California coast to Lee Vining via Yosemite Valley
+2023,Cross-Country,3,O24,TPH,Summer 2023 - Lee Vining to Tonopah
+2023,Cross-Country,4,TPH,ENV,Summer 2023 - Tonopah to the Bonneville Salt Flats
+2023,Cross-Country,5,ENV,FNL,Summer 2023 - Bonneville Salt Flats to the Rockies near Estes Park
+2023,Cross-Country,6,FNL,GKT,Summer 2023 - Rocky Mountains to the Great Smoky Mountains
+2023,Cross-Country,7,GKT,ATL,Summer 2023 - Great Smoky Mountains to Atlanta via Cherokee
+2023,Cross-Country,8,ATL,ROA,Summer 2023 - Atlanta to Roanoke via Spartanburg
+2023,Cross-Country,9,ROA,BWI,Summer 2023 - Roanoke to Baltimore via Washington DC
+2024,Acadia National Park,1,BWI,BOS,Fall 2024 - Baltimore to the Boston area
+2024,Acadia National Park,2,BOS,BHB,Fall 2024 - Boston area to Bar Harbor and Acadia via the Maine coast
+2024,Acadia National Park,3,BHB,BWI,Fall 2024 - Bass Harbor to Baltimore
+2024,Alaska,1,ANC,MCL,Winter 2024 - Anchorage to Denali via Talkeetna
+2024,Alaska,2,MCL,FAI,Winter 2024 - Denali to Fairbanks
+2024,Alaska,3,FAI,PPC,Winter 2024 - Fairbanks to the Arctic Circle sign
+2024,Alaska,4,PPC,FAI,Winter 2024 - Arctic Circle sign to Fairbanks
+2024,Alaska,5,FAI,GKN,Winter 2024 - Fairbanks to Glennallen via Castner Glacier
+2024,Alaska,6,GKN,ANC,Winter 2024 - Glennallen to Anchorage via Palmer
+2025,New River Gorge National Park,1,BWI,CBE,Spring 2025 - Baltimore to Cumberland
+2025,New River Gorge National Park,2,CBE,BKW,Spring 2025 - Cumberland to New River Gorge
+2025,New River Gorge National Park,3,BKW,OKV,Spring 2025 - New River Gorge to Winchester
+2025,New River Gorge National Park,4,OKV,BWI,Spring 2025 - Winchester to Baltimore
+2025,Atlanta,1,BWI,RDU,Fall 2025 - Baltimore to Durham via Richmond
+2025,Atlanta,2,RDU,ATL,Fall 2025 - Durham to Atlanta via Spartanburg
+2025,Atlanta,3,ATL,DAN,Fall 2025 - Atlanta and Stone Mountain to Danville
+2025,Atlanta,4,DAN,BWI,Fall 2025 - Danville to Baltimore
+2025,Florida Outbound,1,BWI,RDU,Winter 2025 - Baltimore to Raleigh
+2025,Florida Outbound,2,RDU,CHS,Winter 2025 - Raleigh to Charleston
+2025,Florida Outbound,3,CHS,SAV,Winter 2025 - Charleston to Savannah
+2025,Florida Outbound,4,SAV,TPA,Winter 2025 - Savannah to Tampa Bay via Silver Springs
+2025,Florida Outbound,5,TPA,X51,Winter 2025 - Gulf Coast to the Everglades via Big Cypress
+2025,Florida Outbound,6,X51,EYW,Winter 2025 - Everglades to Key West via Islamorada
+2025,Florida Outbound,7,EYW,MIA,Winter 2025 - Key West to Miami via Key Largo
+2025,Florida Outbound,8,MIA,TPA,Winter 2025 - Miami to Tampa via Fort Myers
 2026,Outer Banks,1,BWI,MQI,Spring 2026 - Baltimore to central Outer Banks
 2026,Outer Banks,2,MQI,BWI,Spring 2026 - Return to Baltimore
 2026,Maine North Woods,1,BWI,LEB,Summer 2026 - Baltimore to Lebanon NH
