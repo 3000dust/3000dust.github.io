@@ -1,4 +1,18 @@
 year,trip,leg,from,to,note
+2016,Europe (11 countries),1,EDI,LHR,Estimated route · Edinburgh (United Kingdom) to London (United Kingdom)
+2016,Europe (11 countries),2,LHR,CDG,Estimated route · London (United Kingdom) to Paris (France)
+2016,Europe (11 countries),3,CDG,BRU,Estimated route · Paris (France) to Brussels (Belgium)
+2016,Europe (11 countries),4,BRU,AMS,Estimated route · Brussels (Belgium) to Amsterdam (Netherlands)
+2016,Europe (11 countries),5,AMS,CGN,Estimated route · Amsterdam (Netherlands) to Cologne (Germany)
+2016,Europe (11 countries),6,CGN,LUX,Estimated route · Cologne (Germany) to Luxembourg
+2016,Europe (11 countries),7,LUX,BRN,Estimated route · Luxembourg to Bern (Switzerland)
+2016,Europe (11 countries),8,BRN,LI,Estimated route · Bern (Switzerland) to Liechtenstein
+2016,Europe (11 countries),9,LI,INN,Estimated route · Liechtenstein to Innsbruck (Austria)
+2016,Europe (11 countries),10,INN,VCE,Estimated route · Innsbruck (Austria) to Venice (Italy)
+2016,Europe (11 countries),11,VCE,VA,Estimated route · Venice (Italy) to Vatican City
+2020,Tianjin to Enshi,1,TSN,LYA,Tianjin to Luoyang (Henan)
+2020,Tianjin to Enshi,2,LYA,ENH,Luoyang to Enshi (Hubei)
+2020,Tianjin to Enshi,3,ENH,TSN,Return from Enshi to Tianjin
 2022,Great Smoky Mountains,1,ATL,CHA,Fall 2022 - Atlanta to Chattanooga
 2022,Great Smoky Mountains,2,CHA,GKT,Fall 2022 - Chattanooga to Pigeon Forge and the Smokies
 2022,Great Smoky Mountains,3,GKT,ATL,Fall 2022 - Gatlinburg to Atlanta
